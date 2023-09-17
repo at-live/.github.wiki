@@ -24,8 +24,8 @@
             runs-on: ubuntu-latest
         
             steps:
-        	    # 작업에서 액세스할 수 있도록 $GITHUB_WORKSPACE에서 저장소를 체크아웃합니다.
-        			# 코드가 빌드될 환경 세팅
+              # 작업에서 액세스할 수 있도록 $GITHUB_WORKSPACE에서 저장소를 체크아웃합니다.
+              # 코드가 빌드될 환경 세팅
               - uses: actions/checkout@v2
               - name: Set up JDK 17
                 uses: actions/setup-java@v2
@@ -37,7 +37,7 @@
                 run: chmod +x ./gradlew
                 shell: bash
         
-        			# 코드 빌드 진행
+              # 코드 빌드 진행
               - name: Build with Gradle
                 run: ./gradlew build
                 shell: bash
