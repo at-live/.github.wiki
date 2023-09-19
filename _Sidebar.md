@@ -7,3 +7,6 @@
     <summary>2023년 08월</summary>
     <li> <a href="https://github.com/at-live/.github/wiki/20230818-%ED%9A%8C%EC%9D%98%EB%A1%9D">20230818 회의록</a></li>
 </details>
+
+# Reference
+- [ERD](https://www.erdcloud.com/d/S2iq6tvKyJLjxsPdD)
